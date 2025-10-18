@@ -13,5 +13,3 @@ Your tasks are to build a shell that supports the following:
   - [ ] multi-piped and redirection
   - [ ] background processes
   - [ ] directory handling
-
-See the assignment in Canvas for further details and assistance.
